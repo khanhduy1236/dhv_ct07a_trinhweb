@@ -14,7 +14,6 @@ public class ProductDAO {
     public ProductDAO() {
     }
 
-    // ---------------- GET ALL ----------------
     public List<Product> getAllProducts() {
 
     List<Product> list = new ArrayList<>();

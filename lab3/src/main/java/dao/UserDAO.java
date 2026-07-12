@@ -13,7 +13,6 @@ public class UserDAO {
     public UserDAO() {
     }
 
-    // ---------------- BĂM PASSWORD SHA-256 (giống SHA2(...,256) trong MySQL) ----------------
     public static String hashPassword(String rawPassword) {
 
         try {
@@ -33,7 +32,6 @@ public class UserDAO {
         }
     }
 
-    // ---------------- KIỂM TRA ĐĂNG NHẬP ----------------
     public User checkLogin(String username, String rawPassword) {
 
         String hashedPassword = hashPassword(rawPassword);

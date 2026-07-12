@@ -23,17 +23,6 @@ function checkEmail(input) {
   
 
     const emailRegex = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[A-Za-z]{2,3}$/;
-    /*
-    Giải thích:
-    ^: Bắt đầu chuỗi
-    $: Kết thúc chuỗi
-    [a-zA-Z0-9._%+-] các ký tự từ a-z, A-Z,0.9, sau đó có dấu.
-    +: Lặp lại khối trước 1 hoặc nhiều lần (ít nhất 1 lần)
-    [A-Za-z]{2,3} phần .com, .edu, .vn (chỉ được 2-3 ký  tự)
-
-    
-
-    */
 
     if (emailRegex.test(value)) {
 

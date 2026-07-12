@@ -14,7 +14,6 @@ public class RecordDAO {
     public RecordDAO() {
     }
 
-    // ---------------- GET ALL ----------------
     public List<Record> getAllRecords() {
 
     List<Record> list = new ArrayList<>();
@@ -53,7 +52,6 @@ public class RecordDAO {
     return list;
 }
 
-    // ---------------- INSERT ----------------
     public boolean insertRecord(String stname, String course, int fee) {
 
         String sql = """
@@ -79,7 +77,6 @@ public class RecordDAO {
         }
     }
 
-    // ---------------- GET BY ID ----------------
     public Record getRecordById(int id) {
 
         String sql = """
@@ -113,7 +110,6 @@ public class RecordDAO {
         return null;
     }
 
-    // ---------------- UPDATE ----------------
     public boolean updateRecord(int id, String stname, String course, int fee) {
 
         String sql = """
@@ -141,7 +137,6 @@ public class RecordDAO {
         }
     }
 
-    // ---------------- DELETE ----------------
     public boolean deleteRecord(int id) {
 
         String sql = """

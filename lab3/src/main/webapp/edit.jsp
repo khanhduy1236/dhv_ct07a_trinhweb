@@ -4,7 +4,6 @@
 <%@ page import="model.User" %>
 
 <%
-    // Kiểm tra đăng nhập
     User loggedUser = (User) session.getAttribute("user");
     if (loggedUser == null) {
         request.getRequestDispatcher("login.jsp").forward(request, response);
@@ -23,7 +22,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cập nhật sinh viên - Lab 3</title>
     
-    <!-- Load Google Font Inter & Plus Jakarta Sans -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
@@ -61,7 +59,6 @@
             overflow-x: hidden;
         }
 
-        /* Abstract glowing blobs for premium feel */
         .glow-blob {
             position: absolute;
             width: 300px;
@@ -104,7 +101,6 @@
             text-align: center;
         }
 
-        /* Form Controls */
         .form-group {
             margin-bottom: 24px;
         }
@@ -137,7 +133,6 @@
             background: rgba(15, 23, 42, 0.8);
         }
 
-        /* Buttons Layout */
         .button-group {
             display: flex;
             gap: 16px;

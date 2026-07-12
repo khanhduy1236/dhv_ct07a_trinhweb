@@ -18,7 +18,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Quản lý sinh viên - Lab 3</title>
     
-    <!-- Load Google Font Inter & Plus Jakarta Sans -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
@@ -55,7 +54,6 @@
             overflow-x: hidden;
         }
 
-        /* Top Header Navbar */
         .navbar {
             background: rgba(15, 23, 42, 0.6);
             backdrop-filter: blur(12px);
@@ -112,7 +110,6 @@
             box-shadow: 0 4px 12px rgba(239, 68, 68, 0.2);
         }
 
-        /* Dashboard Layout */
         .dashboard-container {
             max-width: 1280px;
             margin: 40px auto;
@@ -128,7 +125,6 @@
             }
         }
 
-        /* Cards styling */
         .card {
             background: var(--card-bg);
             backdrop-filter: blur(12px);
@@ -150,7 +146,6 @@
             line-height: 1.2;
         }
 
-        /* Form Controls */
         .form-group {
             margin-bottom: 20px;
         }
@@ -204,7 +199,6 @@
             box-shadow: 0 6px 16px rgba(168, 85, 247, 0.35);
         }
 
-        /* Table design */
         .table-responsive {
             overflow-x: auto;
             width: 100%;
@@ -239,7 +233,6 @@
             color: #ffffff;
         }
 
-        /* Action buttons */
         .action-links {
             display: flex;
             gap: 10px;
@@ -281,7 +274,6 @@
             box-shadow: 0 4px 10px rgba(239, 68, 68, 0.2);
         }
 
-        /* Empty state styling */
         .empty-state {
             text-align: center;
             padding: 40px 0;
@@ -292,7 +284,6 @@
 </head>
 <body>
 
-    <!-- Header Navbar -->
     <div class="navbar">
         <div class="navbar-brand">
             <h2>Hệ thống quản lý sinh viên</h2>
@@ -306,10 +297,8 @@
         </div>
     </div>
 
-    <!-- Main Container -->
     <div class="dashboard-container">
         
-        <!-- Left Column: Form -->
         <div class="card">
             <h3 class="card-title">Đăng ký sinh viên</h3>
             
@@ -333,7 +322,6 @@
             </form>
         </div>
 
-        <!-- Right Column: Student List -->
         <div class="card">
             <h3 class="card-title">Danh sách sinh viên</h3>
             

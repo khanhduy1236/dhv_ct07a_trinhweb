@@ -25,7 +25,6 @@ public class LoginServlet extends HttpServlet {
 
         if (user != null) {
 
-            // Đăng nhập thành công -> lưu thông tin vào session
             HttpSession session = request.getSession();
             session.setAttribute("user", user);
             request.getRequestDispatcher("index.jsp").forward(request, response);
@@ -34,7 +33,6 @@ public class LoginServlet extends HttpServlet {
 
         } else {
 
-            // Sai tài khoản hoặc mật khẩu -> quay lại trang login kèm thông báo lỗi
             request.setAttribute("error", "Sai tài khoản hoặc mật khẩu!");
             request.getRequestDispatcher("login.jsp").forward(request, response);
         }
